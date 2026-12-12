@@ -1,0 +1,6 @@
+{
+  "name": "BioVault",
+  "description": "Biomedical engineering operations, equipment registry, stock management, breakdown logs, and inter-hospital shipping for Sholingur & Thiruthani Hospitals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
